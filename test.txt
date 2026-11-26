@@ -1,0 +1,9 @@
+Git es un sistema de control de versiones distribuido, gratuito y de código abierto, creado por Linus Torvalds en 2005 para rastrear cambios en archivos y coordinar el trabajo en equipo.
+
+Conceptos clave
+
+• Repositorio: Carpeta que guarda el proyecto y su historial completo de cambios, ya sea en tu equipo (local) o en servicios como GitHub o GitLab (remoto).
+• Ciclo de cambios: Los archivos pasan por modificados, preparados (stage) con git add y confirmados (commit) con git commit para guardar una instantánea del historial.
+• Ramas y fusión (merge): Permiten desarrollar funciones o corregir errores de forma aislada y luego unir los cambios a la rama principal.
+• Historial distribuido: Cada persona tiene una copia completa del repositorio, lo que facilita revertir errores y trabajar sin conexión constante.
+Puedes descargar la herramienta y consultar su documentación oficial en Git.
